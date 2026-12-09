@@ -1,16 +1,16 @@
 {
     "counter": {
-        "ACTIVE": 2937,
-        "INACTIVE": 3267,
+        "ACTIVE": 2986,
+        "INACTIVE": 3276,
         "INVALID": 0,
         "MALICIOUS": 0,
         "SANE": 0,
         "VALID": 0,
-        "total": 6204
+        "total": 6262
     },
     "percentage": {
-        "ACTIVE": 47.340425531914896,
-        "INACTIVE": 52.659574468085104,
+        "ACTIVE": 47.684445863941235,
+        "INACTIVE": 52.315554136058765,
         "INVALID": 0.0,
         "MALICIOUS": 0.0,
         "SANE": 0.0,
